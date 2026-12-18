@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-gutenberg-blocks.gutenbergBlocks",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility", "Data & Storage", "Marketing & Content"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/elalmy/n8n-nodes-gutenberg-blocks#readme"
+			}
+		]
+	},
+	"alias": ["WordPress", "WP", "Gutenberg", "Block Editor", "Markdown", "HTML", "Blocks", "SEO"]
+}

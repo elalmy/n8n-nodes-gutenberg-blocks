@@ -1,0 +1,62 @@
+{
+	"name": "n8n-nodes-gutenberg-blocks",
+	"version": "1.0.0",
+	"description": "Convert Markdown to WordPress Gutenberg blocks, blocks to Markdown, and parse, build, or strip block markup",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"wordpress",
+		"gutenberg",
+		"blocks",
+		"block-editor",
+		"markdown",
+		"seo",
+		"cms",
+		"ai"
+	],
+	"license": "MIT",
+	"homepage": "https://ahmed-abdelhamed.com/",
+	"author": {
+		"name": "Ahmed Abdelhamed",
+		"email": "info@ahmed-abdelhamed.com",
+		"url": "https://ahmed-abdelhamed.com/"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/elalmy/n8n-nodes-gutenberg-blocks.git"
+	},
+	"bugs": {
+		"url": "https://github.com/elalmy/n8n-nodes-gutenberg-blocks/issues"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"nodes": [
+			"dist/nodes/GutenbergBlocks/GutenbergBlocks.node.js"
+		]
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test tests/*.test.mjs",
+		"prepublishOnly": "npm run build && npm run lint && npm test"
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.6.4",
+		"@types/node": "^22.0.0",
+		"eslint": "9.29.0",
+		"n8n-workflow": "^3.6.2",
+		"typescript": "~5.8.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
