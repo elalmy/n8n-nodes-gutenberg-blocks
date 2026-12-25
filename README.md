@@ -1,5 +1,9 @@
 # n8n-nodes-gutenberg-blocks
 
+[![npm version](https://img.shields.io/npm/v/n8n-nodes-gutenberg-blocks?logo=npm)](https://www.npmjs.com/package/n8n-nodes-gutenberg-blocks)
+[![CI](https://github.com/elalmy/n8n-nodes-gutenberg-blocks/actions/workflows/ci.yml/badge.svg)](https://github.com/elalmy/n8n-nodes-gutenberg-blocks/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 An [n8n](https://n8n.io/) community node for working with **WordPress Gutenberg blocks** — built with **zero runtime dependencies**.
 
 Stop stuffing fragile regex scripts into n8n Code nodes just to turn AI-generated Markdown into native WordPress blocks (or turn WordPress posts back into Markdown for RAG, `llms.txt`, and repurposing).
@@ -73,7 +77,7 @@ npm run dev
 ## Resources
 
 - [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/community-nodes/)
-- [Author Website](https://ahmed-abdelhamed.com/)
+- [Author Website](https://ahmed-abdelhamed.com/en/)
 - [Issue Tracker](https://github.com/elalmy/n8n-nodes-gutenberg-blocks/issues)
 
 ## License
